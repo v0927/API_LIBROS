@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de libros</title>
+    <link rel="stylesheet" href="css/sytles.css">
+</head>
+<body>
+    <h1>Gestión de libros</h1>
+
+    <!--Formulario para agregar un nuevo libro-->
+    <section>
+        <h2>Agregar libro</h2>
+        <form id="form-libro">
+            <input type="text" id="titulo" placeholder="Titulo" required/>
+            <input type="text" id="autor" placeholder="Autor" required/>
+            <button type="submit">Agregar</button>
+        </form>
+    </section>
+
+    <!--Listado de libros-->
+    <section>
+        <h2>Listado de libros</h2>
+        <ul id="lista-libros"></ul>
+    </section>
+
+    <!--Consultar libro por id-->
+    <section>
+        <h2>Buscar libro por id</h2>
+        <input type="text" id="buscar-id" placeholder="ID del libro"/>
+        <button id="btn-buscar">Buscar</button>
+        <div id="resultado-busqueda"></div>
+    </section>
+
+    <!--Buscar libro por titulo-->
+    <section>
+        <h2>Buscar libro por titulo</h2>
+        <input type="text" id="buscar-titulo" placeholder="Titulo"/>
+        <button id="btn-buscar-titulo">Buscar</button>
+        <ul id="resultado-titulo"></ul>
+    </section>
+
+    <!--Actualizar libro por id-->
+    <section>
+        <h2>Actualizar libro por id</h2>
+        <input type="text" id="actualizar-id" placeholder="ID del libro"/>
+        <h3>Información que debe actualizar</h3>
+        <input type="text" id="actualizar-titulo" placeholder="Titulo"/>
+        <input type="text" id="actualizar-autor" placeholder="Autor"/>
+        <button id="btn-actualizar">Actualizar</button>
+        <ul id="resultado-actualizar"></ul>
+    </section>
+
+    <script src="js/app.js" type="module"></script>
+</body>
+</html>
